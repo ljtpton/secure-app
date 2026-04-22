@@ -1,0 +1,524 @@
+{
+  "events": [
+    {
+      "id": "bd2f008fbcf648269106978206bcf171",
+      "timestamp": "2026-04-15T19:24:41.266600+00:00",
+      "event_type": "SUSPICIOUS_ACTIVITY",
+      "user_id": null,
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "reason": "Unknown or expired session token",
+        "jti": "3c95ba49f6404353ac5bf28226f3ddbb"
+      },
+      "severity": "WARNING"
+    },
+    {
+      "id": "4996618acfee4ee084410909310255fe",
+      "timestamp": "2026-04-15T19:24:44.625481+00:00",
+      "event_type": "LOGIN_FAILED",
+      "user_id": null,
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan",
+        "reason": "Invalid credentials"
+      },
+      "severity": "WARNING"
+    },
+    {
+      "id": "66f34b4e798349728fcf96aa8b6c81ce",
+      "timestamp": "2026-04-15T19:25:55.215705+00:00",
+      "event_type": "USER_REGISTERED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan",
+        "role": "admin"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "b472c3c87106450892964a1f5d24cc83",
+      "timestamp": "2026-04-15T19:25:59.030037+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "9c42613490af4476a2edecea16f83203"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "bfe32f52c9ae4ffea63cdf8c71f5a9e6",
+      "timestamp": "2026-04-15T19:25:59.032173+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "3d8ce61f6f654a6ca5a719a056d6ea84",
+      "timestamp": "2026-04-15T19:25:59.048758+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "e71e3da26c2b42d1987633284bc451ea",
+      "timestamp": "2026-04-15T19:26:06.126681+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "8c9b46ff880d40c695041c31b90bbc1e",
+      "timestamp": "2026-04-15T19:26:24.924591+00:00",
+      "event_type": "SECURITY_CONFIG_CHANGED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "changes": {
+          "force_secure_cookies": {
+            "old": false,
+            "new": true
+          },
+          "enforce_https": {
+            "old": false,
+            "new": true
+          }
+        }
+      },
+      "severity": "WARNING"
+    },
+    {
+      "id": "dfbba051996344e4a1c870898fed60c9",
+      "timestamp": "2026-04-15T19:26:28.429637+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "a1df85b71ab54ba3a8a829f1c9b22c3b",
+      "timestamp": "2026-04-15T19:26:35.961003+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "4cdadbf48227467d83b086a837b337dc",
+      "timestamp": "2026-04-15T19:26:45.596046+00:00",
+      "event_type": "DOCUMENT_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": "591f48f1ed98443bb99ce6027be419ed",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "title": "test",
+        "version": 1
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "7569d5d120cf4dbb9831e13bab665f4d",
+      "timestamp": "2026-04-15T19:26:45.620306+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": "591f48f1ed98443bb99ce6027be419ed",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "document/591f48f1ed98443bb99ce6027be419ed",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "7332c4dd361541ea9c6ee1bd4f91aaf4",
+      "timestamp": "2026-04-15T19:27:08.410487+00:00",
+      "event_type": "SESSION_DESTROYED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "9c42613490af4476a2edecea16f83203"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "854e05998241439cb2dd7344cdf5d4dd",
+      "timestamp": "2026-04-15T19:27:36.871443+00:00",
+      "event_type": "USER_REGISTERED",
+      "user_id": "ddedb3d9f538401faa5644541746334d",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sat",
+        "role": "user"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "bc9a846915a249e590a6fdb390434197",
+      "timestamp": "2026-04-15T19:27:43.466465+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "ddedb3d9f538401faa5644541746334d",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "37514ab6dd884245908f9987142a754e"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "776c394480934871871ab4a7430d4b5c",
+      "timestamp": "2026-04-15T19:27:43.470050+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "ddedb3d9f538401faa5644541746334d",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sat"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "27a365483e9a4cfeb4762f8f05c6f3b0",
+      "timestamp": "2026-04-15T19:27:48.182212+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "ddedb3d9f538401faa5644541746334d",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "8afd78c417fe475a93fab93b14aa73b5"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "066bce1536e74a23915b9e9d793d3fd4",
+      "timestamp": "2026-04-15T19:27:48.185429+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "ddedb3d9f538401faa5644541746334d",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sat"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "f873e1dd97d74ac39d7b549c6dd68bfd",
+      "timestamp": "2026-04-15T19:28:10.640498+00:00",
+      "event_type": "USER_REGISTERED",
+      "user_id": "54a8621690534aa88e6ce6c67ac03671",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sato",
+        "role": "user"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "1103f83d7ed64bf4ae9a1e044a8a1289",
+      "timestamp": "2026-04-15T19:28:16.536191+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "54a8621690534aa88e6ce6c67ac03671",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "c8747951a6484737af94df6163887642"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "afaa4a305e2f45cba29e6b61ffdfa308",
+      "timestamp": "2026-04-15T19:28:16.541033+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "54a8621690534aa88e6ce6c67ac03671",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sato"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "fad747c2db4942e18ad6231fca12b6fa",
+      "timestamp": "2026-04-15T19:28:21.882434+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "f31b4400eeb84fe5a616238c0e81489e"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "f6f294e0b271491e890e9ace4e12a9de",
+      "timestamp": "2026-04-15T19:28:21.885228+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "4792363f48034087b1d39a0893859134",
+      "timestamp": "2026-04-15T19:28:28.038729+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "54a8621690534aa88e6ce6c67ac03671",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "9614d9badb09427f9d7e0baeaa45328c"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "e8dfe56a284d4e01bcf88fb9e20a7d7b",
+      "timestamp": "2026-04-15T19:28:28.042820+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "54a8621690534aa88e6ce6c67ac03671",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "sato"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "0a719d58503a4154b1e3901afcfee20b",
+      "timestamp": "2026-04-15T19:28:40.877822+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "92551bd3b8e445468a7c73f091f2d270"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "96125d5565284c4fb23307792d35ffbf",
+      "timestamp": "2026-04-15T19:28:40.881361+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "ac25bd84ebd0417a9279c2be80252af1",
+      "timestamp": "2026-04-15T19:31:30.656541+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "381b765253a145cd8d2c6c024bc7df81"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "27927017ba0d4ac0a397e11a883a1f9a",
+      "timestamp": "2026-04-15T19:31:30.660892+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "4468db0ba1af45ca8a830cd0b69f73a0",
+      "timestamp": "2026-04-15T19:31:30.676405+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "65c585a22bfb48608d9694742d475392",
+      "timestamp": "2026-04-15T21:35:48.825344+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "d603baaf75634180807dddd3cc98ff38",
+      "timestamp": "2026-04-15T21:36:04.637255+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "af37d3476fc242478b0033a0136350b7",
+      "timestamp": "2026-04-22T03:13:19.856243+00:00",
+      "event_type": "SESSION_CREATED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "641eb8a9ef6e47c7ba47d09eec83e776"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "e46521bff7644daa9922b5e3e75e0695",
+      "timestamp": "2026-04-22T03:13:19.862804+00:00",
+      "event_type": "LOGIN_SUCCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "username": "Logan"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "09ccf185cc7d40bca6cb339894ab5d05",
+      "timestamp": "2026-04-22T03:13:19.873674+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "ce379c06e67d4c16ae85ced0b8d5fd73",
+      "timestamp": "2026-04-22T03:13:23.563631+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "9a01b699afea406e80ba64aacf7a44e6",
+      "timestamp": "2026-04-22T03:13:32.372644+00:00",
+      "event_type": "DATA_ACCESS",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "resource": "dashboard",
+        "action": "read"
+      },
+      "severity": "INFO"
+    },
+    {
+      "id": "734c8061e835480eb12bf8938a95cb7e",
+      "timestamp": "2026-04-22T03:13:34.681739+00:00",
+      "event_type": "SESSION_DESTROYED",
+      "user_id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "document_id": null,
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "details": {
+        "jti": "641eb8a9ef6e47c7ba47d09eec83e776"
+      },
+      "severity": "INFO"
+    }
+  ]
+}

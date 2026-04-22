@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel narrow">
+  <h2>Upload Encrypted Document</h2>
+  <form method="post" enctype="multipart/form-data">
+    <label for="title">Document Title</label>
+    <input id="title" name="title" maxlength="120" required>
+
+    <label for="document">File</label>
+    <input id="document" name="document" type="file" required>
+
+    <button type="submit">Encrypt and Upload</button>
+  </form>
+  <p class="small">Allowed file types: pdf, txt, doc, docx, png, jpg, jpeg (max 10MB).</p>
+</section>
+{% endblock %}

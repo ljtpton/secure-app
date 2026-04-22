@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "8b90c42d1ea4440f95c30003fd0738cb",
+      "username": "Logan",
+      "email": "ljw98@rutgers.edu",
+      "password_hash": "$2b$12$2oViHLzpVd5ROVyagH6iZONUWTjg9LigQrn.DnF9YRLkAfigBEWFm",
+      "role": "admin",
+      "created_at": "2026-04-15T19:25:55.211456+00:00",
+      "last_login_at": "2026-04-22T03:13:19.849460+00:00",
+      "failed_login_attempts": 0,
+      "last_failed_login_at": null,
+      "lockout_until": null
+    },
+    {
+      "id": "ddedb3d9f538401faa5644541746334d",
+      "username": "sat",
+      "email": "sat@gmail.com",
+      "password_hash": "$2b$12$DRn7bt3xcLyZImjAXqokZOmomOXgOceWWoHTrxWtDsymGlKtvAukC",
+      "role": "user",
+      "created_at": "2026-04-15T19:27:36.866646+00:00",
+      "last_login_at": "2026-04-15T19:27:48.176275+00:00",
+      "failed_login_attempts": 0,
+      "last_failed_login_at": null,
+      "lockout_until": null
+    },
+    {
+      "id": "54a8621690534aa88e6ce6c67ac03671",
+      "username": "sato",
+      "email": "sato@gmail.com",
+      "password_hash": "$2b$12$0.KhdlsOE6HykkG20dT2SO4X4fcdq37ZGbUCMpqUTWPPy6R9hsvLe",
+      "role": "user",
+      "created_at": "2026-04-15T19:28:10.604875+00:00",
+      "last_login_at": "2026-04-15T19:28:28.033477+00:00",
+      "failed_login_attempts": 0,
+      "last_failed_login_at": null,
+      "lockout_until": null
+    }
+  ]
+}

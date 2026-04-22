@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Secure Mission Document Exchange Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body class="{% if current_user %}authed{% endif %}">
+    <header class="site-header">
+      <div class="wrap header-shell">
+        <div class="brand-block">
+          <p class="eyebrow">Classified Operations Portal</p>
+          <h1>Secure Mission Document Exchange Platform</h1>
+        </div>
+        <nav class="top-nav">
+          {% if current_user %}
+            <span class="user-pill">{{ current_user.username }} - {{ current_user.role|upper }}</span>
+            <a class="nav-link" href="{{ url_for('dashboard') }}">Dashboard</a>
+            {% if current_user.role != 'guest' %}
+              <a class="nav-link" href="{{ url_for('upload_document') }}">Upload</a>
+            {% endif %}
+            <a class="nav-link" href="{{ url_for('change_password') }}">Password</a>
+            {% if current_user.role == 'admin' %}
+              <a class="nav-link" href="{{ url_for('admin_users') }}">Admin</a>
+              <a class="nav-link" href="{{ url_for('admin_security_config') }}">Security</a>
+            {% endif %}
+            <form action="{{ url_for('logout') }}" method="post" class="inline-form nav-form">
+              <button type="submit" class="ghost-button">Logout</button>
+            </form>
+          {% else %}
+            <a class="nav-link" href="{{ url_for('login') }}">Login</a>
+            <a class="nav-link" href="{{ url_for('register') }}">Register</a>
+          {% endif %}
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap content-shell">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          <section class="flash-area">
+            {% for category, message in messages %}
+              <div class="flash {{ category }}">{{ message }}</div>
+            {% endfor %}
+          </section>
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel narrow">
+  <h2>Security Configuration</h2>
+  <form method="post">
+    <label>
+      <input type="checkbox" name="force_secure_cookies" {% if config.force_secure_cookies %}checked{% endif %}>
+      Force Secure Session Cookies
+    </label>
+    <p class="small">Only send auth cookies over HTTPS.</p>
+
+    <label>
+      <input type="checkbox" name="enforce_https" {% if config.enforce_https %}checked{% endif %}>
+      Enforce HTTPS Redirects
+    </label>
+    <p class="small">Redirect HTTP requests to HTTPS when behind TLS termination.</p>
+
+    <button type="submit">Save Security Settings</button>
+  </form>
+
+  <p class="small">
+    Last updated: {{ config.updated_at or 'Never' }}
+    {% if config.updated_by %}
+      by user {{ config.updated_by }}
+    {% endif %}
+  </p>
+</section>
+{% endblock %}

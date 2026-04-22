@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel narrow">
+  <h2>Sign In</h2>
+  <form method="post" autocomplete="off">
+    <label for="username">Username or Email</label>
+    <input id="username" name="username" maxlength="254" required>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" maxlength="256" required>
+
+    <button type="submit">Login</button>
+  </form>
+  <p class="small">Need an account? <a href="{{ url_for('register') }}">Register here</a>.</p>
+</section>
+{% endblock %}

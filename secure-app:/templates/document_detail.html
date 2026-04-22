@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel hero compact">
+  <div>
+    <p class="eyebrow muted">Document Operations</p>
+    <h2>{{ document.title }}</h2>
+    <p class="lead">Owner: <strong>{{ owner_username }}</strong></p>
+  </div>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <span>Your Access</span>
+      <strong>{{ current_doc_role|upper }}</strong>
+    </div>
+    <div class="stat-card">
+      <span>Latest Version</span>
+      <strong>v{{ document.latest_version }}</strong>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-head">
+    <h3>Version History</h3>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Version</th>
+          <th>Original Name</th>
+          <th>Uploaded By</th>
+          <th>Uploaded At</th>
+          <th>Size (bytes)</th>
+          <th>SHA-256</th>
+          <th>Download</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for version in versions %}
+          <tr>
+            <td><span class="pill">v{{ version.version }}</span></td>
+            <td>{{ version.original_filename }}</td>
+            <td>{{ version.uploaded_by_name }}</td>
+            <td>{{ version.uploaded_at }}</td>
+            <td>{{ version.size_bytes }}</td>
+            <td><code>{{ version.sha256 }}</code></td>
+            <td>
+              <a href="{{ url_for('download_document_version', doc_id=document.id, version=version.version) }}">
+                Download
+              </a>
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% if can_upload %}
+<section class="panel narrow">
+  <h3>Upload New Version</h3>
+  <form method="post" action="{{ url_for('upload_new_version', doc_id=document.id) }}" enctype="multipart/form-data">
+    <label for="document">New File</label>
+    <input id="document" name="document" type="file" required>
+    <button type="submit">Upload Version</button>
+  </form>
+</section>
+{% endif %}
+
+{% if can_share %}
+<section class="panel narrow">
+  <h3>Share Document</h3>
+  <form method="post" action="{{ url_for('share_document', doc_id=document.id) }}">
+    <label for="username">Target Username</label>
+    <input id="username" name="username" maxlength="20" required>
+
+    <label for="role">Access Role</label>
+    <select id="role" name="role" required>
+      <option value="viewer">viewer</option>
+      <option value="editor">editor</option>
+    </select>
+
+    <button type="submit">Share</button>
+  </form>
+
+  {% if shares %}
+    <h4>Current Shares</h4>
+    <ul class="simple-list">
+      {% for item in shares %}
+        <li>
+          {{ item.username }} - {{ item.role }} (shared by {{ item.shared_by }} at {{ item.shared_at }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if can_delete %}
+<section class="panel narrow">
+  <h3>Delete Document</h3>
+  <p class="small">This permanently removes metadata and securely erases encrypted file blobs from storage.</p>
+  <form method="post" action="{{ url_for('delete_document', doc_id=document.id) }}">
+    <button type="submit">Delete Document</button>
+  </form>
+</section>
+{% endif %}
+{% endblock %}

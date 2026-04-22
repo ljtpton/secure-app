@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel hero">
+  <div>
+    <p class="eyebrow muted">Mission Workspace</p>
+    <h2>Command Dashboard</h2>
+    <p class="lead">Manage encrypted documents, role-based sharing, and full activity traceability.</p>
+    {% if current_user.role != 'guest' %}
+      <a class="button-link" href="{{ url_for('upload_document') }}">Upload New Document</a>
+    {% endif %}
+  </div>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <span>Total Visible Docs</span>
+      <strong>{{ documents|length }}</strong>
+    </div>
+    <div class="stat-card">
+      <span>Current Role</span>
+      <strong>{{ current_user.role|upper }}</strong>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-head">
+    <h3>Accessible Documents</h3>
+  </div>
+  {% if documents %}
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Owner</th>
+            <th>Your Access</th>
+            <th>Latest Version</th>
+            <th>Updated</th>
+            <th>Open</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for doc in documents %}
+            <tr>
+              <td>{{ doc.title }}</td>
+              <td>{{ doc.owner_username }}</td>
+              <td><span class="pill">{{ doc.access_role }}</span></td>
+              <td>v{{ doc.latest_version }}</td>
+              <td>{{ doc.updated_at }}</td>
+              <td><a href="{{ url_for('document_detail', doc_id=doc.id) }}">View</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p>No documents are currently available for your account.</p>
+  {% endif %}
+</section>
+{% endblock %}
